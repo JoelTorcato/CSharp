@@ -46,8 +46,26 @@ class multiplication
     SayHello();
 
     /*
+      If you really want to use an identifier that clashes with a reserved keyword,
+      you can do so by qualifying it with the @prefix.
+
+      The @ symbol doesn't form part of the identifies itself.
+      So, @myVariable is the same as myVariable.
+    */
+
+    // int using = 123; -> Illegal
+    int @using = 123; // Legal
+
+    Console.WriteLine(@using);
+
+    /*
       If a method doesn't receive input, use empty parentheses.
       If it doesn't return any-thing, use the void keyword.
+
+      An identifier must be a whole word, essentially made up of Unicode characters starting with a leet or underscore.
+      C# identifiers are case sensitive. 
+      By convention, parameters, local variables, and private fields should be in camel case (e.g., myVariable),
+      and all other identifiers should be in Pascal case (e.g., MyMethod).
     */
   }
 }
