@@ -22,6 +22,12 @@ class customTypes
       return unit * ratio;
     }
 
+    /*
+      A type contains data members and function members.
+      The data member of UnitConverter is the field called ratio.
+      The function members of UnitConverter are the Convert method and the UnitConverter's constructor.
+    */
+
     public int Minus(int value)
     {
       return ratio - value;
