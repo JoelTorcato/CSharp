@@ -25,5 +25,12 @@ class yourFirstCProgram // This defines a class named Program. In C#, all code m
     Console.WriteLine("The answer is " + 42);
 
     Console.WriteLine(); // This simply moves the cursor to the next line without printing anything.
+
+    // You can have multiple classes and namespaces in a project, but only one Main method is used as the starting point.
+
+    /*
+      Use meaning ful namespace and class names that reflect the purpose of your code.
+      This makes your projects easier to navigate as they grow.
+    */
   }
 }
