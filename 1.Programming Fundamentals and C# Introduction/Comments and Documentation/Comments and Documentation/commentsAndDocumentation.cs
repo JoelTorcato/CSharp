@@ -18,7 +18,9 @@ class commentsAndDocumentation
       you can use multi-line comments.
     */
 
-    /// XML Documentation Comments - C# also suports a special kind of comment. These are called XML documentation comments, and they're used to describe classes, methods, and other members in a structured way.
+    /// XML Documentation Comments - C# also supports a special kind of comment. These are called XML documentation comments, and they're used to describe classes, methods, and other members in a structured way.
+    /// XML comments must be placed immediately before the method or class they describe. They use tags like <summary>, <param>, and <returns>
 
+    // The best comments are concise, relevant, and focused on explaining why something is done-not how.
   }
 }
