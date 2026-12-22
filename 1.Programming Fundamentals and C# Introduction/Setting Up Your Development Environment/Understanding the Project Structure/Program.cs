@@ -1,8 +1,8 @@
 using System;
 
-namespace CSharp.HelloWorld;
+namespace CSharp.Program;
 
-class HelloWorld
+class Program
 {
   static void Main(string[] args)
   {
