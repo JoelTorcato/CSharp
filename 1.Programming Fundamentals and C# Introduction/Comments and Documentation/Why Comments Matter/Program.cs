@@ -1,12 +1,8 @@
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace CSharp.ProgrammingFundamentalsandCSharpIntroduction.CommentsandDocumentation.commentsAndDocumentation;
+namespace CSharp.Program;
 
-class commentsAndDocumentation
+class Program
 {
   static void Main(string[] args)
   {
@@ -14,6 +10,7 @@ class commentsAndDocumentation
 
     /*
       Multi-Line Comments
+      
       For longer explanations, or when you want to comment out a block of code, 
       you can use multi-line comments.
     */
