@@ -1,15 +1,11 @@
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace CSharp.ProgrammingFundamentalsandCSharpIntroduction.CommentsandDocumentation.WhentoUseEachType.whenToUseEachType;
+namespace CSharp.Program;
 
 /// <summary>
 /// The main class of the application.
 /// </summary>
-class whenToUseEachType
+class Program
 {
   /// <summary>
   /// The entry point of the program.
